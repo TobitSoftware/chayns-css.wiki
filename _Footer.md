@@ -1,5 +1,6 @@
 
 ```HTML
+<!-- To get started.. -->
 <!-- Load the chayns API and styles from our server -->
 
 <!-- styles -->
