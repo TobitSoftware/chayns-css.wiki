@@ -27,7 +27,7 @@ A footer is used to give additional information for content in your Tapp (e.g. a
 ### Unordered List
 An unordered list with black squares infront of each list item.
 ```HTML
-<ul class='list list--square'>
+<ul class="list list--square">
   <li>Sample 1</li>
   <li>Sample 2</li>
 </ul>
@@ -36,7 +36,7 @@ An unordered list with black squares infront of each list item.
 ### Ordered List
 An ordered list with numbers infront of each list item.
 ```HTML
-<ol class='list'>
+<ol class="list">
   <li>Sample 1</li>
   <li>Sample 2</li>
 </ol>
