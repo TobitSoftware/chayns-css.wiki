@@ -1,4 +1,3 @@
-# chayns® styles
 This is the wiki to our chayns® styles. Here you will find all the information necessary for start working with our styles.
 
 Before you start using our API, we recommend you to start with some preparations. The following will help you to set up your index.html in a proper way and allow you an easy start.
