@@ -33,7 +33,7 @@ Every Tapp starts with a headline and an intro text, that either describe the Ta
 ```
 
 ### Tapp Content
-If the Tapp is more than just your intro you can add more content to this element. It provides correct margins and paddings for you.
+If the Tapp is more than just your intro you can add more content to this element. It provides correct margins and paddings for you as it seperates the content from the intro.
 ```HTML
 <div class="tapp">
   <div class="tapp__intro">...
