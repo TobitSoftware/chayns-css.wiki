@@ -1,5 +1,5 @@
 A tapp is structured in different parts. The basic elements to create a tapp in chayns design are explained below.<br>
-Every page is displayed on white background. The current color scheme will be indicated through precise color accents (Icons, Headlines, Buttons, Accordion-headers).
+Every page is displayed on white background (or in dark mode). The current color scheme will be indicated through precise color accents (Icons, Headlines, Buttons, Accordion-headers).
 
 ### Tapp
 The tapp class adds margin and padding to the surroundings. It is design to ensure a good looking design on both mobile and pc. It works as a container for the classes "tapp__intro" and "tapp__content".
