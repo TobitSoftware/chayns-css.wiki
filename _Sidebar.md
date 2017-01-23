@@ -1,6 +1,6 @@
 ## Table of Contents
 
-1. <a href="https://github.com/TobitSoftware/chayns-css/wiki">Getting Started</a>
+1. <a href="https://github.com/TobitSoftware/chayns-css/wiki/chayns®-styles">Getting Started</a>
 2. <a href="https://github.com/TobitSoftware/chayns-css/wiki/Container">Container</a>
 3. <a href="https://github.com/TobitSoftware/chayns-css/wiki/Basic-Elements">Basic Elements</a>
 4. <a href="https://github.com/TobitSoftware/chayns-css/wiki/Structural-Elements">Structural Elements</a>
