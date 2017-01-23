@@ -102,5 +102,5 @@ You can customize the accordions to your liking. There are a lot of parameters t
  .right 
 
  /*Allows to close other accordions on open a new accordion with the same value for data-group attribute*/ 
- data-group='value' 
+ data-group="value" 
 ```
