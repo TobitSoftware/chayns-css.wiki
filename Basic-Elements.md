@@ -1,4 +1,8 @@
-chayns® provides a lot of different elements that have a uniform style. Most elements will be highlighted by discrete colors, that adjust to the current color scheme.
+chayns® provides a lot of different elements that have a uniform style. Most elements will be highlighted by discrete colors, that adjust to the current color scheme. Here you can find information to our headline styles and list styles.
+
+**The following image shows the different kinds of headlines.**
+
+![](http://tappqa.tobit.com/Training/ST/GitHubImages/headlines.png)
 
 ### Headline
 The main Tapp headline. The headline is colored in the color scheme and represents the biggest font-size in chayns design.
@@ -23,6 +27,10 @@ A footer is used to give additional information for content in your Tapp (e.g. a
 ```HTML
 <h4>Sample</h4>
 ```
+<br>
+**Here you can see the two style types of lists.**
+
+![](http://tappqa.tobit.com/training/st/githubimages/lists.png)
 
 ### Unordered List
 An unordered list with black squares infront of each list item.
