@@ -9,4 +9,4 @@ chayns® automatically turns a Facebook page into a native, living smartphone ap
 
 With chayns®, you'll reach your customers, guests, members, patients and clients. chayns® creates unprecedented, strong relationships. And it is the platform for many other things helping you to boost your business. Simply reaching more: with chayns®.
 
-To get started, you can follow this [wiki](https://github.com/TobitSoftware/chayns-css/wiki/chayns%C2%AE-styles) or alternatively take a look at the [chayns® js wiki](https://github.com/TobitSoftware/chayns-js/wiki).
+**To get started, you can follow this [wiki](https://github.com/TobitSoftware/chayns-css/wiki/chayns%C2%AE-styles) or alternatively take a look at the [chayns® js wiki](https://github.com/TobitSoftware/chayns-js/wiki).**
