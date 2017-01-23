@@ -1,7 +1,7 @@
-<a href="https://github.com/TobitSoftware/chayns-css/wiki">Getting Started</a><br>
-<a href="https://github.com/TobitSoftware/chayns-css/wiki/Container">Container</a><br>
-<a href="https://github.com/TobitSoftware/chayns-css/wiki/Basic-Elements">Basic Elements</a><br>
-<a href="https://github.com/TobitSoftware/chayns-css/wiki/Structural-Elements">Structural Elements</a><br>
-<a href="https://github.com/TobitSoftware/chayns-css/wiki/Form-Elements">Form Elements</a><br>
-<a href="https://github.com/TobitSoftware/chayns-css/wiki/Accordions">Accordions</a><br>
-<a href="https://github.com/TobitSoftware/chayns-css/wiki/Media-Elements">Media Elements</a><br>
+1. <a href="https://github.com/TobitSoftware/chayns-css/wiki">Getting Started</a>
+2. <a href="https://github.com/TobitSoftware/chayns-css/wiki/Container">Container</a>
+3. <a href="https://github.com/TobitSoftware/chayns-css/wiki/Basic-Elements">Basic Elements</a>
+4. <a href="https://github.com/TobitSoftware/chayns-css/wiki/Structural-Elements">Structural Elements</a>
+5. <a href="https://github.com/TobitSoftware/chayns-css/wiki/Form-Elements">Form Elements</a> 
+6. <a href="https://github.com/TobitSoftware/chayns-css/wiki/Accordions">Accordions</a>
+7. <a href="https://github.com/TobitSoftware/chayns-css/wiki/Media-Elements">Media Elements</a>
