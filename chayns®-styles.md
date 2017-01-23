@@ -37,7 +37,7 @@ Before you start using our API, we recommend you to start with some preparations
 </html>
 ```
 
-If you are looking for a uniform design similar to our usual tapps, you can use the class structure set up in the code snippet.<br><br>
+If you are looking for a uniform design similar to our usual tapps, you can use the class structure set up in the code snippet. See more at our wiki entry about container classes.<br><br>
 <b>class="tapp"</b><br>
 The tapp class adds margin and padding to the surroundings. It is designed to ensure a good looking design on both mobile and pc. This class also serves as a container for the intro and content.
 
