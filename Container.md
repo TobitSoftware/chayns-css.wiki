@@ -5,7 +5,7 @@ The following image shows all the container components of a tapp. <br>
 ![](http://tappqa.tobit.com/training/st/githubimages/container.png)
 
 ### Tapp
-The tapp class adds margin and padding to the surroundings. It is design to ensure a good looking design on both mobile and pc. It works as a container for the classes "tapp__intro" and "tapp__content".
+The tapp class adds margin and padding to the surroundings. It is designed to ensure a good looking design on both mobile and pc. It works as a container for the classes "tapp__intro" and "tapp__content".
 ```HTML
 <div class="tapp">... your tapp content...</div>
 ```
