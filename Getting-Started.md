@@ -1,5 +1,3 @@
-This is the wiki to our chayns® styles. Here you will find all the information necessary for start working with our styles.
-
 Before you start using our API, we recommend you to start with some preparations. The following will help you to set up your index.html in a proper way and allow you an easy start.
 * Include the .css file at the end of your head tag. This allows you to use the styles that are used in our Tapps and provides you with a uniform design on all devices. 
 * Include the .js file at the end of your body tag. This script is required for some style ( e.g. accordion ) and offers some useful functions in addition.
