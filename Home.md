@@ -8,7 +8,7 @@ The design delivered through the Content Delivery Network of chayns® will allwa
 
 ### Table of Contents
 * [Home](https://github.com/TobitSoftware/chayns-css/wiki)
-* [Getting Started](https://github.com/TobitSoftware/chayns-css/wiki/chayns®-styles)
+* [Getting Started](https://github.com/TobitSoftware/chayns-css/wiki/Getting-Started)
 * [Container](https://github.com/TobitSoftware/chayns-css/wiki/Container)
 * [Basic Elements](https://github.com/TobitSoftware/chayns-css/wiki/Basic-Elements)
 * [Structural Elements](https://github.com/TobitSoftware/chayns-css/wiki/Structural-Elements)
