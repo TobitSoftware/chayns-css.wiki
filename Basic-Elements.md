@@ -12,7 +12,7 @@ The sub-headline is used to divide your Tapp into different areas.
 <h2>Sample</h2>
 ```
 
-### Sub-Headline
+### Small Sub-Headline
 The small sub-headline is used to divide your text into different paragraphs.
 ```HTML
 <h3>Sample</h3>
