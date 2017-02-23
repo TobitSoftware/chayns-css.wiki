@@ -7,7 +7,7 @@ The input field is used to get free input from the user (e.g. name). The placeho
 ```
 
 ### Responsive Input
-Similar to the usual input. Different placeholder animation.
+Similar to the usual input. The placeholder is contained in the label element and has a different animation than the normal input.
 ```html
 <div class="input-group">
   <input class="input" type="text" style="width: 100%; margin-bottom: 5px;"  required>
