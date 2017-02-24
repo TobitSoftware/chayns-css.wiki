@@ -1,7 +1,7 @@
 Forms are used to allow the user different kinds of input possibilities. Chayns provides different kinds of inputs. You can choose between the following types.
 
 ### Validation
-It is now possible to validate inputs by using the validate attribute with a regular expression. If the entered text isn't valid, the text color turns red, otherwise it turns green.
+It is now possible to validate inputs by using the validate attribute with a regular expression. If the entered text isn't valid, the text color turns red, otherwise it turns to the default text color.
 ```HTML
 <input type="text" class="input" placeholder="Only accepts one 'a'" validate="^a$">
 ```
