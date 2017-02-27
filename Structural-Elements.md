@@ -1,5 +1,7 @@
 Structural elements are used to arrange elements in relation to each other.
 
+<a href="http://developers.chayns.net/StructuralElements">Here</a> is a showcase to get you a better picture.
+
 ### Table
 
 The chayns® API provides a responsive table system that is easy to use. The sourrounding div element needs the class "table". Rows can be added with the class "table__row" and cells with "table__cell"'.
