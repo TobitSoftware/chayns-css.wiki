@@ -1,6 +1,6 @@
 Accordions are used as fold out tables. You can hide content in them. Accorions that should close each other must be asigned to the same data-group attribute.
 
-<a href="http://developers.chayns.net/Accordions">Here</a> is a showcase to get you a better picture.
+<a href="http://developers.chayns.net/Accordion">Here</a> is a showcase to get you a better picture.
 
 ### Basic Accordion
 The basic accordion just contains text and other content. It is possible to specify an intro text that is seperated from the content in the body.
