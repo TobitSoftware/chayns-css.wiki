@@ -1,5 +1,7 @@
 chayns® provides a lot of different elements that have a uniform style. Most elements will be highlighted by discrete colors, that adjust to the current color scheme. Here you can find information to our headline styles and list styles.
 
+<a href="http://developers.chayns.net/BasicElements">Here</a> is a showcase to get you a better picture.
+
 ### Headline
 The main Tapp headline. The headline is colored in the color scheme and represents the biggest font-size in chayns design.
 ```HTML
