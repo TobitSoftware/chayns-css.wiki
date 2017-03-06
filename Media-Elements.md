@@ -1,6 +1,6 @@
 Media elements allows you to create an image gallery or to upload images to your tapp.
 
-<a href="http://developers.chayns.net/MediaElements">Here</a> is a showcase to get you a better picture.
+Check out this <a href="http://developers.chayns.net/MediaElements">samples</a>.
 
 ### Gallery
 This element will display images. You may provide one or more images that will be displayed.
