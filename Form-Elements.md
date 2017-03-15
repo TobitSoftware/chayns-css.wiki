@@ -81,6 +81,6 @@ This element allows you to search for chayns® users by using an input. To searc
 <input id="test" type="text" class="input" finder="person" placeholder="name" style="width: 100%" />
 <script>
   var finder = document.querySelector("#test");
-  finder.addEventListener("finderChange", console.log(data));
+  finder.addEventListener("finderChange", function (data) { console.log(data); });
 </script>
 ```
