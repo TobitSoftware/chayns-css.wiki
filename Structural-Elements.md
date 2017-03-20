@@ -38,7 +38,7 @@ The chayns® API provides you with a responsive grid system that is easy to use.
 </div>
 ```
 
-### Dekstop Grid
+### Desktop Grid
 The grid system works with proportions. You can assign multiple devices to one item. ".col-1-2-desktop" defines, that - on a desktop - the item should take one half of the column's width.
 ```HTML
 <div class="grid">
