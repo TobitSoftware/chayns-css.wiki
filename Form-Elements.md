@@ -12,14 +12,14 @@ It is now possible to validate inputs by using the validate attribute with a reg
 ### Input
 The input field is used to get free input from the user (e.g. name). The placeholder should describe the kind of input that is expected.
 ```html
-<input class="input" type="text" placeholder="sample" style="width: 100%; margin-bottom: 5px;" required>
+<input class="input" type="text" placeholder="sample" required>
 ```
 
 ### Responsive Input
 Similar to the usual input. The placeholder is contained in the label element and has a different animation than the normal input.
 ```html
 <div class="input-group">
-  <input class="input" type="text" style="width: 100%; margin-bottom: 5px;"  required>
+  <input class="input" type="text" required>
   <label>sample</label>
 </div>
 ```
@@ -27,13 +27,13 @@ Similar to the usual input. The placeholder is contained in the label element an
 ### Textarea
 The textarea is used if the input field is too small for the expected text (e.g. description texts). The placeholder should describe the kind of input that is expected.
 ```html
-<textarea class="input"  placeholder="Long Sample"  type="text"  style="width: 100%"></textarea>
+<textarea class="input"  placeholder="Long Sample"  type="text"></textarea>
 ```
 
 ### Autogrow Textarea
 The textarea is used if the input field is too small for the expected text (e.g. description). The autogrow attribute changes the height of the textarea to match the height of it's content. If the item was added after chayns was ready, the function chayns.ui.autogrow.init() has to be executed.
 ```html
-<textarea class="input" autogrow placeholder="placeholder" style="width: 100%"></textarea>
+<textarea class="input" autogrow placeholder="placeholder"></textarea>
 ```
 
 ### Checkbox
