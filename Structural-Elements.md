@@ -1,7 +1,6 @@
 Structural elements are used to arrange elements in relation to each other.
 
-Check out this <a href="http://developers.chayns.net/StructuralElements">samples</a>.
-
+Check out this <a href="https://design.chayns.net/TabellarischeAuflistungen">samples</a>.
 
 ### Table
 

@@ -1,7 +1,5 @@
 Media elements allows you to create an image gallery or to upload images to your tapp.
 
-Check out this <a href="http://developers.chayns.net/MediaElements">samples</a>.
-
 ### Gallery
 This element will display images. You may provide one or more images that will be displayed.
 ```HTML
@@ -12,6 +10,8 @@ This element will display images. You may provide one or more images that will b
 
 ### Image Upload
 This element adds styles for a proper image upload element. But you still need to provide the functionality.
+
+Check out this <a href="https://design.chayns.net/Fileupload">samples</a>.
 ```HTML
 <div class="image-upload">
   <div class="image-upload__image"  style="background-image: url()">

@@ -1,6 +1,6 @@
 chayns® provides a lot of different elements that have a uniform style. Most elements will be highlighted by discrete colors, that adjust to the current color scheme. Here you can find information to our headline styles and list styles.
 
-Check out this <a href="http://developers.chayns.net/BasicElements">samples</a>.
+Check out this <a href="https://design.chayns.net/1665295">samples</a>.
 
 ### Headline
 The main Tapp headline. The headline is colored in the color scheme and represents the biggest font-size in chayns design.
@@ -26,8 +26,17 @@ A footer is used to give additional information for content in your Tapp (e.g. a
 <h4>Sample</h4>
 ```
 
+### Paragraph
+An paragraph is used to display text.
+```HTML
+<p>
+    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore 
+    magna aliquyam erat, sed diam voluptua.
+</p>
+```
+
 ### Unordered List
-An unordered list with black squares infront of each list item.
+An unordered list with black squares in front of each list item.
 ```HTML
 <ul class="list list--square">
   <li>Sample 1</li>
@@ -36,10 +45,16 @@ An unordered list with black squares infront of each list item.
 ```
 
 ### Ordered List
-An ordered list with numbers infront of each list item.
+An ordered list with numbers in front of each list item.
 ```HTML
 <ol class="list">
   <li>Sample 1</li>
   <li>Sample 2</li>
 </ol>
+```
+
+### Text overflow
+If you want to cut your text overflow you just have to add `ellipsis` to your classes.
+```HTML
+<h1 class="ellipsis">This text is tooooooooooooooooooooooo long for this row</h1>
 ```
