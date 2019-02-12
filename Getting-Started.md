@@ -15,7 +15,7 @@ Before you start using our API, we recommend you to start with some preparations
   <title>Tapp</title>
 
   <!--Load the chayns styles-->
-  <link rel="stylesheet" href="https://chayns-res.tobit.com/API/V3.1/css/chayns.min.css">
+  <link rel="stylesheet" href="https://api.chayns.net/css/v4.0/">
  </head>
  <body>
  
@@ -30,7 +30,7 @@ Before you start using our API, we recommend you to start with some preparations
  </div>
 
   <!--Load the js chayns API-->
-  <script src="https://chayns-res.tobit.com/API/V3.1/js/chayns.min.js"></script>
+  <script src="https://api.chayns-static.space/js/v4.0/chayns.min.js"></script>
  </body>
 </html>
 ```

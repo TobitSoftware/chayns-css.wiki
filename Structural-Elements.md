@@ -3,7 +3,6 @@ Structural elements are used to arrange elements in relation to each other.
 Check out this <a href="https://design.chayns.net/TabellarischeAuflistungen">samples</a>.
 
 ### Table
-
 The chayns® API provides a responsive table system that is easy to use. The sourrounding div element needs the class "table". Rows can be added with the class "table__row" and cells with "table__cell"'.
 ```HTML
 <div class="table">
@@ -15,16 +14,6 @@ The chayns® API provides a responsive table system that is easy to use. The sou
     <div class="table__cell">2-1</div>
     <div class="table__cell">2-2</div>
   </div>
-</div>
-```
-
-### <a name="equalizer">Equalizer</a>
-You can create container with equal dimensions by using a few data attributes. Apply the data-equalizer attribute to a parent container. Then apply the "data-equalizer-width", "data-equalizer-height" or "data-equalizer-both" attribute to each element you'd like to have an equal dimension. The dimension will always be equal to that of the biggest element. To nest elements you need to add an id to the attribute of the elements that belong to the same group. To equalize components after the dom is ready invoke `chayns.ui.equalizer.init()`.
-```HTML
-<div data-equalize="buttons">
-  <button data-equalize-width="buttons" class="button">LongButton</button>
-  <button data-equalize-width="buttons" class="button">Short</button>
-  <button data-equalize-width="buttons" class="button">Button</button>
 </div>
 ```
 

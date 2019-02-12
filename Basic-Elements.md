@@ -23,7 +23,7 @@ The small sub-headline is used to divide your text into different paragraphs.
 ### Footer
 A footer is used to give additional information for content in your Tapp (e.g. a upload date below a picture).
 ```HTML
-<h4>Sample</h4>
+<footer>Sample</footer>
 ```
 
 ### Paragraph
