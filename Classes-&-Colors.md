@@ -80,7 +80,7 @@ This are the available color sets:
     - medium[4]
     - dark[3]
 - Static colors
-    - shades[8]
+    - shade[8]
     - red[4]
     - yellow[4]
     - green[4]
@@ -91,7 +91,7 @@ Here's an example:
 <div class="chayns__color--white-3">
     Hello World!
 </div>
-<div class="chayns__background-color--dark-2 chayns__border-color--shades-7">
+<div class="chayns__background-color--dark-2 chayns__border-color--shade-7">
     Hello World!
 </div>
 ```
