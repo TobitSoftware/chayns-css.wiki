@@ -7,3 +7,4 @@
 5. <a href="https://github.com/TobitSoftware/chayns-css/wiki/Basic-Elements">Basic Elements</a>
 6. <a href="https://github.com/TobitSoftware/chayns-css/wiki/Structural-Elements">Structural Elements</a>
 7. <a href="https://github.com/TobitSoftware/chayns-css/wiki/Form-Elements">Form Elements</a> 
+8. <a href="https://github.com/TobitSoftware/chayns-css/wiki/Accordions-without-React">Accordions without React</a> 
