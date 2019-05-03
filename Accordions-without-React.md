@@ -12,7 +12,7 @@ You can use the accordions also without React, using the chayns-ui:
 <script src="https://api.chayns-static.space/ui/v4.0/chayns-ui.min.js"></script>
 ```
 
-For the accordions to work, you have to run `chayns.ui.initAll()` after chayns-ui has been loaded.
+For the accordions to work, you have to run `chayns.ui.accordion.init()` or `chayns.ui.initAll()` after chayns-ui has been loaded.
 
 ### Example
 
