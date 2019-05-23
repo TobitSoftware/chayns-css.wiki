@@ -15,7 +15,7 @@ Before you start using our API, we recommend you to start with some preparations
   <title>Tapp</title>
 
   <!--Load the chayns styles-->
-  <link rel="stylesheet" href="https://api.chayns.net/css/v4.0/">
+  <link rel="stylesheet" href="https://api.chayns.net/css/v4.2/">
  </head>
  <body>
  
