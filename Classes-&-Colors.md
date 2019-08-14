@@ -76,6 +76,8 @@ You need to replace ``COLOR`` with one of the following colors:
 - ``primary``: Site color
 - ``headline``: Headline color
 - ``text``: Text color
+- ``header-bar``: Header bar color
+- ``cw-background``: Chayns web background color
 - ``000``-``009``: Grey gradations 
 - ``100``-``109``: Gradations of the site color
 - ``200``-``209``: Gradations of the site color
@@ -93,3 +95,9 @@ Here's an example:
     Hello World!
 </div>
 ```
+
+### JSON
+
+You can also get the colors as JSON. The endpoint for this is available at the following URL:
+
+``https://api.chayns.net/colors/v4.2/{{SITE_ID}}/``
