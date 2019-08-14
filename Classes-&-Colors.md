@@ -64,6 +64,8 @@ If you need to know that chayns is ready, you can check for the `chayns-ready`-c
 chayns sites always have a specific site color, which the manager can set for himself. In addition, chayns reserves 
 certain colors, which are used specifically for warnings, specific numbers, etc.
 
+You can view all colors on this site: [https://design.chayns.net/Farben](https://design.chayns.net/Farben) (german).
+
 ### Site color
 To use the site color as text-, background- or border-color, you can use this classes:
 
