@@ -58,3 +58,6 @@ If you want to cut your text overflow you just have to add `ellipsis` to your cl
 ```HTML
 <h1 class="ellipsis">This text is tooooooooooooooooooooooo long for this row</h1>
 ```
+
+### Default font size
+If you want to use the default font size for an element which has another font size, you can set the class `default-font-size`.
